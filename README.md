@@ -7,3 +7,7 @@ This is a C++ fractal animation programmed in C++ with OpenGL.
 Watch the video on YouTube: 
 
 https://www.youtube.com/watch?v=iUjGBzcDcFk
+
+## References
+
+Check out my [references here](https://github.com/sc-adams/Cross-Platform-Game-Engine-CPP/edit/main/references.md).
